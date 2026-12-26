@@ -41,7 +41,7 @@ h1,h2,h3{font-family:var(--bas);font-weight:600;line-height:1.02;letter-spacing:
 .dil{display:flex;gap:4px;font-weight:600;font-size:15px}.dil a{padding:8px 9px;border-radius:9px;color:var(--gri)}.dil a[aria-current]{color:inherit;background:#2b130b14}.dil a:hover{color:var(--kir)}
 .mbtn,.mmenu{display:none}
 .film{height:880vh;position:relative}.yap{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--kagit)}
-.poster,#fk{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.poster{object-position:8% 50%}#fk{opacity:0;transition:opacity .45s}#fk.hazir{opacity:1}.giris .poster{animation:pgel .5s 3.2s both}@keyframes pgel{from{opacity:0}}
+.poster,#fk{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.poster{object-position:8% 50%}#fk{opacity:0;transition:opacity .45s}#fk.hazir{opacity:1}.poster.ilkk{display:none;object-position:27.6% 50%;transform:scale(1.014);transform-origin:27.6% 50%}.giris .poster.ilkk{display:block}.giris .poster:not(.ilkk){opacity:0}.sonk{display:none}
 .fy{position:absolute;top:50%;transform:translateY(-50%);width:min(43vw,820px);z-index:2;visibility:hidden;transition:visibility 0s .4s}
 .fy.on{visibility:visible;transition-delay:0s}.js .fy:not(.on) .li{transition-duration:.35s;transition-timing-function:ease-in;transition-delay:0s!important;transform:translateY(-112%);opacity:0;transition-property:transform,opacity}.js .fy.sonra:not(.on) .li{transform:translateY(112%)}
 .sol{left:var(--kenar)}.sag{right:var(--kenar);width:min(38vw,740px)}
@@ -114,11 +114,11 @@ a:hover>.ar{transform:translateX(5px)}
 @media(prefers-reduced-motion:reduce){.li,.ac3,.sut,.sut>img,.ust{transition-duration:.01s!important}.ipucu i::after{animation:none}}
 @media(max-aspect-ratio:9999/10000){
 .film{--fn:calc(74px + env(safe-area-inset-bottom))}
-.poster,#fk{height:calc(100% - var(--fn) + 22px);inset-block-end:auto;object-position:50% 0}
+.poster,#fk{height:calc(100% - var(--fn) + 22px);inset-block-end:auto;object-position:50% 0}.poster.ilkk{object-position:50% 0;transform-origin:50% 0}.sonk{display:block}.fy .buyuk{max-width:none}
 .fy,.sag,.ilk,[dir=rtl] .ilk{left:0;right:0;width:auto;top:auto;bottom:calc(var(--fn) - 27px);transform:translateY(calc(100% + 90px));background:var(--kagit);border-radius:26px 26px 0 0;padding:22px var(--kenar) 32px;transition:transform .45s cubic-bezier(.6,0,.8,.4),visibility 0s .45s}
 .fy.on,[dir=rtl] .ilk.on{transform:none;transition:transform .8s var(--yay),visibility 0s}
 .fnav{left:0;right:0;transform:none}
-.fy .buyuk{font-size:clamp(29px,8vw,58px);line-height:1.06}.ilk .dev{font-size:clamp(36px,10.6vw,84px)}
+.fy .buyuk{font-size:clamp(25px,7.9vw,58px);line-height:1.12}.ilk .dev{font-size:clamp(36px,10.6vw,84px)}
 .fy .ince{margin-top:10px;font-size:clamp(16px,2.2vw,20px);max-width:32em}.fy .bag{margin-top:2px;padding-bottom:6px}
 }
 @media(max-width:950px) and (min-aspect-ratio:1/1){
@@ -128,3 +128,4 @@ a:hover>.ar{transform:translateX(5px)}
 .fnav{left:0;right:0;transform:none}
 }
 @media(max-width:900px){main a[href^="mailto:"]:not(.btn),main a[href^="tel:"]:not(.btn){display:inline-block;padding:11px 0;margin:-6px 0}}
+@media(max-aspect-ratio:9999/10000){.fy:not(.ilk) .ln,.fy:not(.ilk) .li{display:inline;transform:none!important}.fy:not(.ilk) .buyuk{text-wrap:balance}}

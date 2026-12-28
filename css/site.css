@@ -40,7 +40,7 @@ h1,h2,h3{font-family:var(--bas);font-weight:600;line-height:1.02;letter-spacing:
 .acilir.acik .liste{opacity:1;visibility:visible;transform:none}
 .dil{display:flex;gap:4px;font-weight:600;font-size:15px}.dil a{padding:8px 9px;border-radius:9px;color:var(--gri)}.dil a[aria-current]{color:inherit;background:#2b130b14}.dil a:hover{color:var(--kir)}
 .mbtn,.mmenu{display:none}
-.film{height:1400vh;position:relative}.yap{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--kagit)}
+.film{height:max(1400vh,14500px);position:relative}.yap{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--kagit)}
 .poster,#fk{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.poster{object-position:8% 50%}#fk{opacity:0;transition:opacity .45s}#fk.hazir{opacity:1}.poster.ilkk{display:none;object-position:27.6% 50%;transform:scale(1.014);transform-origin:27.6% 50%}.giris .poster.ilkk{display:block}.giris .poster:not(.ilkk){opacity:0}.sonk{display:none}
 .fy{position:absolute;top:50%;transform:translateY(-50%);width:min(43vw,820px);z-index:2;visibility:hidden;transition:visibility 0s .4s}
 .fy.on{visibility:visible;transition-delay:0s}.js .fy:not(.on) .li{transition-duration:.35s;transition-timing-function:ease-in;transition-delay:0s!important;transform:translateY(-112%);opacity:0;transition-property:transform,opacity}.js .fy.sonra:not(.on) .li{transform:translateY(112%)}
